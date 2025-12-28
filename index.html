@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Font Awesome</title>
+
+		<link
+			rel="stylesheet"
+			href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+		/>
+
+		<link rel="stylesheet" href="style.css" />
+	</head>
+	<body>
+		<h1>Font Awesome</h1>
+
+		<section>
+			<h2>1. Типы иконок</h2>
+			<p>Font Awesome предлагает несколько стилей иконок:</p>
+
+			<div class="example icon-row">
+				<div>
+					<i class="fas fa-home fa-2x"></i>
+					<p>Solid (fas)</p>
+				</div>
+				<div>
+					<i class="far fa-heart fa-2x"></i>
+					<p>Regular (far)</p>
+				</div>
+				<div>
+					<i class="fab fa-github fa-2x"></i>
+					<p>Brands (fab)</p>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<h2>2. Размеры иконок</h2>
+
+			<div class="example icon-row">
+				<div>
+					<i class="fas fa-star fa-lg"></i>
+					<p>fa-lg</p>
+				</div>
+				<div>
+					<i class="fas fa-star fa-2x"></i>
+					<p>fa-2x</p>
+				</div>
+				<div>
+					<i class="fas fa-star fa-3x"></i>
+					<p>fa-3x</p>
+				</div>
+				<div>
+					<i class="fas fa-star fa-4x"></i>
+					<p>fa-4x</p>
+				</div>
+				<div>
+					<i class="fas fa-star fa-5x"></i>
+					<p>fa-5x</p>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<h2>3. Иконки в списках</h2>
+
+			<div class="example">
+				<ul class="fa-ul">
+					<li>
+						<span class="fa-li"><i class="fas fa-check"></i></span>Сделать
+						домашнее задание
+					</li>
+					<li>
+						<span class="fa-li"><i class="fas fa-book"></i></span>Прочитать
+						учебник
+					</li>
+					<li>
+						<span class="fa-li"><i class="fas fa-code"></i></span
+						>Попрактиковаться в HTML
+					</li>
+				</ul>
+			</div>
+		</section>
+
+		<section>
+			<h2>4. Анимированные иконки</h2>
+
+			<div class="example icon-row">
+				<div>
+					<i class="fas fa-cog fa-spin fa-2x"></i>
+					<p>Вращение (fa-spin)</p>
+				</div>
+				<div>
+					<i class="fas fa-circle-notch fa-pulse fa-2x"></i>
+					<p>Пульсация (fa-pulse)</p>
+				</div>
+				<div>
+					<i class="fas fa-bell fa-shake fa-2x"></i>
+					<p>Shake</p>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<h2>5. Трансформации</h2>
+
+			<div class="example icon-row">
+				<div>
+					<i class="fas fa-arrow-right fa-2x fa-rotate-90"></i>
+					<p>rotate 90</p>
+				</div>
+				<div>
+					<i class="fas fa-arrow-right fa-2x fa-rotate-180"></i>
+					<p>rotate 180</p>
+				</div>
+				<div>
+					<i class="fas fa-arrow-right fa-2x fa-rotate-270"></i>
+					<p>rotate 270</p>
+				</div>
+				<div>
+					<i class="fas fa-arrow-right fa-2x fa-flip-horizontal"></i>
+					<p>flip horizontal</p>
+				</div>
+				<div>
+					<i class="fas fa-arrow-right fa-2x fa-flip-vertical"></i>
+					<p>flip vertical</p>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<h2>6. Комбинированные иконки</h2>
+
+			<div class="example icon-row">
+				<div>
+					<span class="fa-stack fa-2x">
+						<i class="fas fa-circle fa-stack-2x"></i>
+						<i class="fas fa-user fa-stack-1x fa-inverse"></i>
+					</span>
+					<p>Stack фон и иконка</p>
+				</div>
+
+				<div>
+					<i class="fas fa-camera fa-2x fa-border"></i>
+					<p>Border рамка</p>
+				</div>
+			</div>
+		</section>
+
+		<section>
+			<h2>7. Иконки через CSS</h2>
+
+			<div class="example">
+				<a href="#" class="btn">Профиль</a>
+
+				<div class="code">
+					.btn::before {<br />
+					&nbsp;&nbsp;content: "\f007";<br />
+					&nbsp;&nbsp;font-family: "Font Awesome 6 Free";<br />
+					&nbsp;&nbsp;font-weight: 900;<br />
+					}
+				</div>
+			</div>
+		</section>
+	</body>
+</html>
